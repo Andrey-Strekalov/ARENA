@@ -1,0 +1,30 @@
+# Зависимости (самая тяжелая папка, в git ее не заливаем)
+node_modules/
+
+# Результаты сборки Vite (генерируется автоматически)
+dist/
+dist-ssr/
+*.local
+
+# Логи (если npm упадет, он создаст эти файлы)
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Настройки редакторов и ОС (у всех разработчиков свои)
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Переменные окружения (секретные ключи, пароли)
+.env
+.env.local
+.env.*.local
+
+# Файлы кэша TypeScript
+*.tsbuildinfo

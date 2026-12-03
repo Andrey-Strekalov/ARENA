@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ARENA — спортивный портал: клубы, рейтинги, избранное." />
+  <title>ARENA — спортивный портал</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="#home" data-nav="home" aria-label="ARENA — на главную">
+        <span class="brand__mark">A</span>
+        <span class="brand__text">ARENA<small>sports portal</small></span>
+      </a>
+      <nav class="nav" aria-label="Навигация">
+        <button class="nav__link is-active" type="button" data-nav="home">Главная</button>
+        <button class="nav__link" type="button" data-nav="catalog">Клубы</button>
+        <button class="nav__link" type="button" data-nav="profile">Профиль</button>
+      </nav>
+      <button class="fav-counter" type="button" data-nav="profile" aria-label="Избранное">
+        <span>♥</span><b data-fav-count>0</b>
+      </button>
+    </div>
+  </header>
+
+  <main id="app" class="app" aria-live="polite"></main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>ARENA · ЛР 18 · финальный проект</span>
+      <span>TypeScript · Fetch API · localStorage</span>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

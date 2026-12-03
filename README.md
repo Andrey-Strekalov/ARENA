@@ -34,4 +34,5 @@ npm run typecheck
 npm run build
 ```
 
-Публичный деплой не выполнялся: требуется аккаунт Vercel/Netlify.
+## Деплой
+- Vercel: https://arena-six-lac.vercel.app/
